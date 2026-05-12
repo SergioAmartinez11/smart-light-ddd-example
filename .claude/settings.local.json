@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\sergi\\\\development\\\\ddd-example-project\\\\src\\\\LightSensor.Domain\\\\Class1.cs\" -ErrorAction SilentlyContinue)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\sergi\\\\development\\\\ddd-example-project\\\\src\\\\LightSensor.Application\\\\Class1.cs\" -ErrorAction SilentlyContinue)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\sergi\\\\development\\\\ddd-example-project\\\\src\\\\LightSensor.Infrastructure\\\\Class1.cs\" -ErrorAction SilentlyContinue)",
+      "Bash(Write-Output \"Boilerplate removed\")",
+      "Bash(dotnet build *)",
+      "Bash(ls -R src --include=\"*.cs\")",
+      "Bash(find src *)",
+      "Bash(dir /s /b src\\\\*.cs)"
+    ]
+  }
+}

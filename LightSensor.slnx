@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LightSensor.Api/LightSensor.Api.csproj" />
+    <Project Path="src/LightSensor.Application/LightSensor.Application.csproj" />
+    <Project Path="src/LightSensor.Domain/LightSensor.Domain.csproj" />
+    <Project Path="src/LightSensor.Infrastructure/LightSensor.Infrastructure.csproj" />
+  </Folder>
+</Solution>
